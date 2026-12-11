@@ -172,6 +172,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "VZOR",
+        "description": "## What's new\n\n- Added **Xiaomi Smart Band 9**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## Description\n\nVZOR — Earth porthole face, Vostok 1\n\nThe screen is a porthole looking down. You can only see a curved stretch of horizon at the Earth's upper right: black space above, Prussian-blue sea and ochre land below. The Earth hangs on the minute hand and turns 6° each minute, sliding past Europe, the Arctic, North America, South America and Africa in turn over the hour\n\nAiming reticle marks are etched on the window glass and sway gently when you move your wrist. The time is written in the empty space; in AOD only the dark-blue time and a line of horizon remain\n\nUpdate: added a REDMI Watch 6 version, and swapped in a rebuilt Pro package\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
